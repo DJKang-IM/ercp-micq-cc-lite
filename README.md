@@ -17,6 +17,8 @@ size_categories:
 
 # ERCP-MICQ-CC-lite
 
+Full corpus available under NDA for research collaboration / employment. Contact: drkangim@naver.com
+
 Coarse-grained **preview** of ERCP fluoroscopy segmentation labels from the ERCP-MICQ / MIQR-CC pilot.
 This is **not** the full-resolution research corpus.
 

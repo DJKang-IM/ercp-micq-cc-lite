@@ -19,6 +19,8 @@ size_categories:
 
 Full corpus available under NDA for research collaboration / employment. Contact: drkangim@naver.com
 
+Original data containing identifiable information cannot be released publicly without IRB approval.
+
 Coarse-grained **preview** of ERCP fluoroscopy segmentation labels from the ERCP-MICQ / MIQR-CC pilot.
 This is **not** the full-resolution research corpus.
 

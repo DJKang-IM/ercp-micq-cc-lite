@@ -22,8 +22,11 @@ if exist "..\MIQR-CC-Dataset\processed" (
 
 echo === 3. Push to Hugging Face ===
 hf auth whoami || (echo Run: hf auth login & exit /b 1)
-hf repo create DJKang-IM/ercp-micq-cc-lite --type dataset --exist-ok
+hf repos create DJKang-IM/ercp-micq-cc-lite --type dataset --exist-ok
 hf upload DJKang-IM/ercp-micq-cc-lite . . --repo-type dataset --exclude ".git/*" --commit-message "Update lite preview"
+
+REM Optional: create empty gated full dataset repo (enable gating in HF web UI)
+hf repos create DJKang-IM/ercp-micq-cc --type dataset --exist-ok
 
 echo === Done ===
 echo Lite public:  https://huggingface.co/datasets/DJKang-IM/ercp-micq-cc-lite

@@ -1,0 +1,19 @@
+# Lite bundle — no full-res pixels
+data/coarse_256/**/*.jpg
+data/coarse_256/**/*.png
+
+# Build outputs (regenerate locally)
+data/coco/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets
+.env
+*.token
+
+# OS
+.DS_Store
+Thumbs.db

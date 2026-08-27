@@ -85,6 +85,8 @@ python scripts/build_coarse_lite.py ^
 
 See [docs/VIA_TO_COCO.md](docs/VIA_TO_COCO.md) for export details.
 
+See [docs/HVAL_VALIDATION.md](docs/HVAL_VALIDATION.md) for **train vs human-validation (hval)** split and known CBD failure patterns.
+
 ## Serving rules (API / Space)
 
 See [SERVING_RULES.md](SERVING_RULES.md).
